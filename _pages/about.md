@@ -26,6 +26,11 @@ I also mentor ~30 undergraduates year round for CS Capstone projects and support
   <h2>📰 Recent News</h2>
   <div class="news-container">
     <div class="news-item">
+      <div class="news-date">December 2026</div>
+      <strong>Our paper <a href="https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/aaai27_coi_ml.pdf" target="_blank" rel="noopener">'Learning with Conflicts of Interest'</a> has been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener">AAAI-27</a>.</strong>
+    </div>
+
+    <div class="news-item">
       <div class="news-date">October 2026</div>
       <strong>Our papers <a href="https://arxiv.org/pdf/2603.05704" target="_blank">'Querying with Conflicts of Interest'</a> and <a href="https://arxiv.org/pdf/2605.15504" target="_blank">'Learning with Conflicts of Interest'</a> have been accepted to the <a href="https://bialign-workshop.github.io/neurips2026" target="_blank">BiAlign workshop at NeurIPS 2026</a>.</strong>
     </div>

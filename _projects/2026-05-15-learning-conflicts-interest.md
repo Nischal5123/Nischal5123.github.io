@@ -15,7 +15,7 @@ header:
 <div class="project-header">
   <h1>Learning with Conflicts of Interest</h1>
   <div class="project-meta">
-    <strong>arXiv 2026</strong> - May 2026 - Machine Learning and AI
+    <strong>Accepted to AAAI-27</strong> - Machine Learning and AI
   </div>
 </div>
 
@@ -39,8 +39,11 @@ This work frames the interaction between users and ML systems as a game with con
 </div>
 
 <div style="text-align: center; margin: 2em 0;">
-  <a href="https://arxiv.org/pdf/2605.15504" target="_blank" class="btn-enhanced btn-primary">
-    Read Paper
+  <a href="https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/aaai27_coi_ml.pdf" target="_blank" rel="noopener" class="btn-enhanced btn-primary">
+    AAAI-27 Paper
+  </a>
+  <a href="{{ page.paperurl }}" target="_blank" rel="noopener" class="btn-enhanced btn-secondary">
+    arXiv Preprint
   </a>
   <a href="https://anonymous.4open.science/r/Learning-w-COI-4B41/README.md" target="_blank" class="btn-enhanced btn-secondary">
     Code + Data
