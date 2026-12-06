@@ -10,7 +10,7 @@
       themeToggle.title = isDark ? 'Switch to light mode' : 'Switch to dark mode';
       document.querySelector('meta[name="theme-color"]').content = isDark ? '#10151f' : '#ffffff';
     }
-    setTheme(document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
+    setTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
     themeToggle.hidden = false;
     themeToggle.addEventListener('click', () => {
       const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
