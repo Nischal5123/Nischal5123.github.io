@@ -48,9 +48,8 @@ nav a[aria-current] { border-bottom-color: var(--accent); }
 :root[data-theme="light"] .theme-icon--sun { display: none; }
 :root[data-theme="light"] .theme-icon--moon { display: block; }
 .intro { display: grid; grid-template-columns: minmax(0, 1fr) 174px; gap: 3rem; align-items: start; padding: 3.3rem 0 2.2rem; }
-.eyebrow { color: var(--accent); font-weight: 600; font-size: .88rem; margin-bottom: .7rem; }
 .intro-role { color: var(--muted); font-size: 1.08rem; margin-top: .6rem; margin-bottom: 1.45rem; }
-.intro-copy > p:not(.eyebrow):not(.intro-role) { margin-top: 1rem; }
+.intro-copy > p:not(.intro-role) { margin-top: 1rem; }
 .portrait { width: 174px; height: 210px; object-fit: cover; object-position: center 32%; border-radius: 5px; margin-top: .3rem; }
 .profile-links { display: flex; flex-wrap: wrap; gap: .1rem .6rem; margin-top: 1.2rem; }
 .profile-links a, .text-link, .project-actions a { font-size: .9rem; font-weight: 650; }
@@ -74,8 +73,8 @@ nav a[aria-current] { border-bottom-color: var(--accent); }
 :root:not([data-theme="light"]) img.conference-icon { background: #f8fafc; border-radius: 2px; box-shadow: 0 0 0 2px #f8fafc; }
 .project { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 2rem; padding-block: 1.9rem; border-top: 1px solid var(--line); scroll-margin-top: 6.5rem; }
 .publication-year + .project { border-top: 0; padding-top: .5rem; }
-.project-visual { display: flex; align-items: center; justify-content: center; align-self: start; min-width: 0; min-height: 150px; padding: .4rem; background: #fff; border: 1px solid var(--line); border-radius: 3px; }
-.project-visual img { width: 100%; height: auto; max-height: 200px; object-fit: contain; }
+.project-visual { display: flex; align-items: center; justify-content: center; align-self: start; min-width: 0; aspect-ratio: 5 / 3; padding: .4rem; background: #fff; border: 1px solid var(--line); border-radius: 3px; }
+.project-visual img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
 .project-program { display: inline-block; color: var(--muted); font-size: .82rem; font-weight: 500; margin-bottom: .45rem; }
 .project-title { font-size: 1.1rem; font-weight: 650; }
 .project-title a { color: var(--ink); }
@@ -120,11 +119,10 @@ nav a[aria-current] { border-bottom-color: var(--accent); }
   nav a { font-size: .87rem; }
   .intro { grid-template-columns: minmax(0, 1fr) 96px; column-gap: 1.3rem; row-gap: 1.5rem; padding: 1.8rem 0 1.9rem; }
   .intro-copy { display: contents; }
-  .intro-copy .eyebrow { grid-column: 1; margin: .2rem 0 -.8rem; }
-  .intro h1 { grid-column: 1; font-size: clamp(1.85rem, 6.5vw, 2.5rem); }
-  .intro-role { grid-column: 1; font-size: .92rem; margin: -.8rem 0 0; }
-  .portrait { grid-column: 2; grid-row: 1 / span 3; width: 96px; height: 122px; margin-top: 0; align-self: center; }
-  .intro-copy > p:not(.eyebrow):not(.intro-role) { grid-column: 1 / -1; margin-top: 0; }
+  .intro h1 { grid-column: 1; grid-row: 1; font-size: clamp(1.85rem, 6.5vw, 2.5rem); }
+  .intro-role { grid-column: 1; grid-row: 2; font-size: .92rem; margin: 0; align-self: start; }
+  .portrait { grid-column: 2; grid-row: 1 / span 2; width: 96px; height: 122px; margin-top: 0; align-self: center; }
+  .intro-copy > p:not(.intro-role) { grid-column: 1 / -1; margin-top: 0; }
   .profile-links { grid-column: 1 / -1; margin-top: -.6rem; }
   .section { padding: 1.5rem 0 1.7rem; }
   h2 { font-size: 1.4rem; }
@@ -132,8 +130,7 @@ nav a[aria-current] { border-bottom-color: var(--accent); }
   .news-list li { grid-template-columns: minmax(0, 1fr); gap: .2rem; padding-block: .75rem; }
   .news-date { padding: 0; font-size: .83rem; }
   .project { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; padding-block: 1.7rem; scroll-margin-top: 8rem; }
-  .project-visual { width: 100%; min-height: 0; padding: .8rem; }
-  .project-visual img { max-height: 260px; }
+  .project-visual { width: 100%; padding: .8rem; }
   .project-title { font-size: 1.12rem; }
   .project-program { font-size: .85rem; }
   .project-authors, .project-venue { font-size: .9rem; }
