@@ -3,7 +3,7 @@ title: Learning with Conflicts of Interest
 collection: projects
 permalink: "/projects/2026-05-15-learning-conflicts-interest"
 date: '2026-12-01'
-venue: AAAI 2027 · Accepted · Preprint
+venue: AAAI 2027 · Accepted
 paperurl: https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/aaai27_coi_ml.pdf
 codeurl: https://github.com/OSU-IDEA-Lab/Learning-w-COI
 header:

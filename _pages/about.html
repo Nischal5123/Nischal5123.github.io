@@ -14,6 +14,19 @@ redirect_from:
     <p class="intro-role">PhD Candidate in Computer Science</p>
     <p>I develop methods for <strong>trustworthy and reliable interaction with AI systems and agents</strong>, particularly when their objectives differ from those of users. My research combines data management, machine learning and game theory to help users obtain reliable information and make informed decisions.</p>
     <p>I am part of the <a href="https://research.engr.oregonstate.edu/idea/">IDEA Lab</a> at <a href="https://oregonstate.edu/">Oregon State University</a>, advised by <a href="https://engineering.oregonstate.edu/people/arash-termehchy">Professor Arash Termehchy</a>.</p>
+    <aside class="availability-callout" aria-label="Internship availability">
+      <p><strong>Actively looking</strong> for research and applied scientist internships in <strong>Spring/Summer 2027</strong>.</p>
+    </aside>
+    <ul class="education-summary" aria-label="Education">
+      <li>
+        <strong>M.Eng., Computer Science</strong> at <a href="https://oregonstate.edu/">Oregon State University</a>
+        <span class="education-detail">Minor in Artificial Intelligence · June 2026</span>
+      </li>
+      <li>
+        <strong>B.Sc., Computer Science</strong> at <a href="https://www.troy.edu/">Troy University</a>
+        <span class="education-detail">Minor in Statistics · December 2019</span>
+      </li>
+    </ul>
     <div class="profile-links" aria-label="Contact and profile links">
       <a href="{{ site.author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar">{% include profile-icon.html name='scholar' %}</a>
       <a href="https://github.com/{{ site.author.github }}" aria-label="GitHub" title="GitHub">{% include profile-icon.html name='github' %}</a>
@@ -82,7 +95,10 @@ redirect_from:
     <li>
       <span class="timeline-date">{{ item.date }}</span>
       {% if item.icon %}<img class="organization-icon" src="{{ item.icon | relative_url }}" alt="" width="48" height="48" loading="lazy">{% endif %}
-      <div><h3><a href="{{ item.url }}">{{ item.organization }}</a></h3><p>{{ item.role }}</p></div>
+      <div>
+        <h3>{{ item.role }}</h3>
+        <p class="timeline-details"><a href="{{ item.url }}">{{ item.organization }}</a>{% if item.location %}<span class="timeline-location"> · {{ item.location }}</span>{% endif %}</p>
+      </div>
     </li>
     {% endfor %}
   </ol>
