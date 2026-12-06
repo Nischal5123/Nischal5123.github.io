@@ -5,7 +5,7 @@ permalink: "/projects/2026-05-15-learning-conflicts-interest"
 date: '2026-12-01'
 venue: AAAI 2027 · Accepted · Preprint
 paperurl: https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/aaai27_coi_ml.pdf
-codeurl: https://anonymous.4open.science/r/Learning-w-COI-4B41/README.md
+codeurl: https://github.com/OSU-IDEA-Lab/Learning-w-COI
 header:
   teaser: learning-conflicts-teaser.png
 anchor: learning-conflicts

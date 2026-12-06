@@ -7,7 +7,7 @@ venue: DaSHSys @ VLDB 2026 · Workshop
 venue_url: https://dashsys-workshop-vldb.github.io/
 paperurl: https://vldb.org/2026/Workshops/VLDB-Workshops-2026/DASHSys/DASHSys26_28.pdf
 slidesurl: https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/querying-coi-slides.pdf
-codeurl: https://github.com/OSU-IDEA-Lab/Querying-With-Conflicts
+codeurl: https://github.com/OSU-IDEA-Lab/Querying-With-Conflicts/tree/dev
 header:
   teaser: querying-conflicts-teaser.png
 anchor: querying-conflicts
