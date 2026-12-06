@@ -1,5 +1,7 @@
 ---
 - date: December 2026
+  text: Our paper 'Reliable Learning from Misaligned Agents' has been accepted to the <a href="https://embodied-meta-alignment.pages.dev/">Embodied AI Meta-alignment Workshop at AAAI-27</a>.
+- date: December 2026
   text: Our paper <a href="https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/aaai27_coi_ml.pdf">'Learning
     with Conflicts of Interest'</a> has been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI-27</a>.
 - date: October 2026

@@ -1,6 +1,24 @@
 (() => {
   'use strict';
 
+  const themeToggle = document.querySelector('.theme-toggle');
+  if (themeToggle) {
+    function setTheme(theme) {
+      document.documentElement.dataset.theme = theme;
+      const isDark = theme === 'dark';
+      themeToggle.setAttribute('aria-pressed', String(isDark));
+      themeToggle.title = isDark ? 'Switch to light mode' : 'Switch to dark mode';
+      document.querySelector('meta[name="theme-color"]').content = isDark ? '#10151f' : '#ffffff';
+    }
+    setTheme(document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
+    themeToggle.hidden = false;
+    themeToggle.addEventListener('click', () => {
+      const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      setTheme(theme);
+      try { localStorage.setItem('theme', theme); } catch (_) {}
+    });
+  }
+
   const navLinks = [...document.querySelectorAll('nav a[href^="#"]')];
   const sections = [...document.querySelectorAll('[data-section]')];
   const header = document.querySelector('.site-header');
@@ -37,9 +55,10 @@
   if (newsScroll) {
     const newsList = newsScroll.querySelector('.news-list');
     function sizeNews() {
-      const fourthUpdate = newsList.children[Math.min(3, newsList.children.length - 1)];
-      if (fourthUpdate) {
-        const height = fourthUpdate.getBoundingClientRect().bottom - newsList.getBoundingClientRect().top;
+      const visibleCount = Number(newsScroll.dataset.visibleCount) || 5;
+      const lastVisibleUpdate = newsList.children[Math.min(visibleCount - 1, newsList.children.length - 1)];
+      if (lastVisibleUpdate) {
+        const height = lastVisibleUpdate.getBoundingClientRect().bottom - newsList.getBoundingClientRect().top;
         newsScroll.style.maxHeight = Math.ceil(height) + 'px';
       }
     }
