@@ -1,0 +1,29 @@
+{% assign project = include.project %}
+{% assign program = site.data.research[project.program] %}
+<article id="{{ project.anchor }}" class="project" aria-labelledby="{{ project.anchor }}-title">
+  <a class="project-visual" href="{{ project.paperurl | relative_url }}" aria-label="Read {{ project.title | escape }}">
+    <img src="{{ project.header.teaser | prepend: '/images/' | relative_url }}" alt="Research visual for {{ project.title | escape }}" loading="lazy" decoding="async">
+  </a>
+  <div class="project-copy">
+    {% if program %}<a class="project-program" href="{{ program.url }}" title="{{ program.title | escape }} at the IDEA Lab">{{ program.name }}</a>{% endif %}
+    <h4 class="project-title" id="{{ project.anchor }}-title"><a href="{{ project.publicationurl | default: project.paperurl | relative_url }}">{{ project.title }}</a></h4>
+    {% if project.authors %}<p class="project-authors">{{ project.authors | escape | replace: 'Nischal Aryal', '<strong>Nischal Aryal</strong>' }}</p>{% endif %}
+    <p class="project-venue">{% include conference-icon.html text=project.venue %}{% if project.venue_url %}<a href="{{ project.venue_url }}">{{ project.venue }}</a>{% else %}{{ project.venue }}{% endif %}</p>
+    {% if project.note %}<p class="project-note">{% include conference-icon.html text=project.note_workshop_name %}{{ project.note }}{% if project.note_workshop_url %} <a href="{{ project.note_workshop_url }}">{{ project.note_workshop_name }}</a>.{% endif %}</p>{% endif %}
+    <div class="project-actions" aria-label="Resources for {{ project.title | escape }}">
+      <a href="{{ project.paperurl | relative_url }}">Paper</a>
+      {% if project.codeurl %}<a href="{{ project.codeurl }}">Code</a>{% endif %}
+      {% if project.bibtex %}<a href="#bib-{{ project.anchor }}" class="bibtex-toggle" aria-controls="bib-{{ project.anchor }}" aria-expanded="false">BibTeX</a>{% endif %}
+      {% if project.publicationurl %}<a href="{{ project.publicationurl }}">Publication</a>{% endif %}
+      {% if project.extendedurl %}<a href="{{ project.extendedurl }}">Full version</a>{% endif %}
+      {% if project.demourl %}<a href="{{ project.demourl }}">Demo</a>{% endif %}
+    </div>
+    {% if project.bibtex %}
+    <div id="bib-{{ project.anchor }}" class="citation" tabindex="-1">
+      <div class="citation-header"><span>BibTeX</span><button type="button" class="copy-citation" hidden>Copy</button></div>
+      {% if project.citation_note %}<p class="project-note">{{ project.citation_note }}</p>{% endif %}
+      <pre><code>{{ project.bibtex | escape }}</code></pre>
+    </div>
+    {% endif %}
+  </div>
+</article>

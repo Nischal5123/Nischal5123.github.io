@@ -1,6 +1,12 @@
 main:
-  - title: "Teaching"
-    url: /teaching/
+  - title: "News"
+    url: /#news
 
-  - title: "Projects"
-    url: /projects/
+  - title: "Publications"
+    url: /#publications
+
+  - title: "Timeline"
+    url: /#timeline
+
+  - title: "Teaching"
+    url: /#teaching

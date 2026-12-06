@@ -1,0 +1,13 @@
+{% assign destination = page.section_target | default: '/#teaching' | relative_url %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0;url={{ destination }}">
+  <link rel="canonical" href="{{ page.section_target | default: '/#teaching' | absolute_url }}">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+</head>
+<body><p>This content is now on the <a href="{{ destination }}">main page</a>.</p></body>
+</html>

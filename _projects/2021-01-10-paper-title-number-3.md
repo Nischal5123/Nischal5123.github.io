@@ -1,33 +1,27 @@
 ---
-title: "Prediction of Cotton Field on Integrated Environmental Data"
+title: Prediction of Cotton Field on Integrated Environmental Data
 collection: projects
-permalink: /projects/2021-01-10-paper-title-number-3
-excerpt: "The agriculture and farming industry plays a vital role in the economy. However, the importance of agriculture cannot be fully quantified in terms of its economic profit."
+selected: false
+permalink: "/projects/2021-01-10-paper-title-number-3"
 date: 2021-01-10
-venue: "ICAART"
-paperurl: 'http://dx.doi.org/10.5220/0010240707810786'
-citation: "" 
+venue: ICAART 2021
+paperurl: https://www.scitepress.org/Papers/2021/102407/102407.pdf
 header:
   teaser: Prediction-Cotton.png
+anchor: cotton-prediction
+display_year: 2021
+authors: Sarthak Mishra, Long Ma, and Nischal Aryal
+publicationurl: https://doi.org/10.5220/0010240707810786
+bibtex: |-
+  @inproceedings{mishra2021cotton,
+    title = {Prediction of Cotton Field on Integrated Environmental Data},
+    author = {Sarthak Mishra and Long Ma and Nischal Aryal},
+    booktitle = {Proceedings of the 13th International Conference on Agents and Artificial Intelligence},
+    volume = {2},
+    pages = {781--786},
+    year = {2021},
+    publisher = {SCITEPRESS},
+    doi = {10.5220/0010240707810786}
+  }
+section_target: "/#publications"
 ---
-
-<div class="project-header">
-  <h1>Prediction of Cotton Field on Integrated Environmental Data</h1>
-  <div class="project-meta">
-    <strong>ICAART 2021</strong> • Published in January 2021
-  </div>
-</div>
-
-<div class="project-card">
-  ![Prediction-Cotton.png](Prediction-Cotton.png)
-  
-  ## Abstract
-  
-  
-</div>
-
-<div style="text-align: center; margin: 2em 0;">
-    <a href="http://dx.doi.org/10.5220/0010240707810786" target="_blank" class="btn-enhanced btn-primary">
-        📥 Download Paper
-    </a>
-</div>

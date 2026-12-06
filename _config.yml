@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Nischal Aryal"
 title_separator          : "-"
 name                     : &name "Nischal Aryal"
-description              : &description "Graduate Student at Oregon State University"
+description              : &description "PhD Candidate in Computer Science at Oregon State University"
 url                      : https://Nischal5123.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Nischal5123.github.io"
@@ -170,15 +170,15 @@ defaults:
       path: ""
       type: teaching
     values:
-      layout: single
-      author_profile: true
+      layout: section-redirect
+      sitemap: false
   # _projects
   - scope:
       path: ""
       type: projects
     values:
-      layout: single
-      author_profile: true
+      layout: section-redirect
+      sitemap: false
 
 # Sass/SCSS
 sass:

@@ -1,0 +1,54 @@
+---
+- date: December 2026
+  text: Our paper <a href="https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/aaai27_coi_ml.pdf">'Learning
+    with Conflicts of Interest'</a> has been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI-27</a>.
+- date: October 2026
+  text: Our papers <a href="https://arxiv.org/pdf/2603.05704">'Querying with Conflicts
+    of Interest'</a> and <a href="https://arxiv.org/pdf/2605.15504">'Learning with
+    Conflicts of Interest'</a> have been accepted to the <a href="https://bialign-workshop.github.io/neurips2026">BiAlign
+    workshop at NeurIPS 2026</a>.
+- date: July 2026
+  text: A short version of <a href="https://vldb.org/2026/Workshops/VLDB-Workshops-2026/DASHSys/DASHSys26_28.pdf">'Querying
+    with Conflicts of Interest'</a> appeared at the <a href="https://dashsys-workshop-vldb.github.io/">DaSHSys
+    workshop at VLDB 2026</a>.
+- date: June 2026
+  text: Our demo paper <a href="https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/vldb_demo_minprep.pdf">'Minimal
+    Data Cleaning for Model Training by MinPrep'</a> has been accepted to PVLDB 2026.
+- date: September 2025
+  text: Our <a href="https://openreview.net/pdf?id=ehpewotzMI">paper</a> has been
+    accepted to <a href="https://reliablemlworkshop.github.io/#call">NeurIPS,2025</a>
+    workshop on Reliable ML from Unreliable Data workshop
+- date: April 2025
+  text: Another paper has been accepted to <a href="https://karmaresearch.github.io/NILS2025/">VLDB,2025</a>
+    workshop on Large-Scale Neurosymbolic Learning Systems (LS-NSL) workshop
+- date: March 2025
+  text: Our paper on minimal imputation for data preparation has been accepted to
+    <a href="https://deemworkshop.github.io/2025/index.html">DEEM workshop, 2025</a>
+- date: January 2025
+  text: Our benchmark user modeling study <a href="https://dl.acm.org/doi/10.1145/3708359.3712154">'Analyzing
+    the Shifts in Users Data Focus in Exploratory Visual Analysis'</a> has been accepted
+    to <a href="https://iui.acm.org/2025/">IUI,2025</a>
+- date: June 2024
+  text: Started my Data and Visualization Scientist internship at <a href="https://inari.com/">Inari
+    Agriculture</a> @ Purdue University Research Park
+- date: April 2024
+  text: 'Our Human-Aware System, <a href="https://nischal5123.github.io/files/SIGMOD_Shiftscope.pdf">''ShiftScope:
+    Adapting Visualization Recommendations to Users'' Dynamic Data Focus''</a> will
+    be demoed at <a href="https://2024.sigmod.org/index.shtml">SIGMOD,2024</a>'
+- date: March 2024
+  text: Our work on integrating user into Interactive Data Exploration workflow,<a
+    href="https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/icde_24_paper.pdf">'User
+    Learning In Interactive Data Exploration'</a> has been accepted to <a href="https://icde2024.github.io/CFP_lightning.html">ICDE,2024</a>
+- date: February 2024
+  text: Our work on Machine Learning over Missing Data,<a href="https://research.engr.oregonstate.edu/idea/ml-dirty-data">'Certain
+    and Approximately Certain Statistical Models'</a> has been accepted to <a href="https://2024.sigmod.org/index.shtml">SIGMOD,2024</a>
+- date: December 2023
+  text: Our work <a href="https://arxiv.org/pdf/2312.09407.pdf">'How does user behavior
+    evolve in Exploratory Visual Analysis'</a> has been accepted to <a href="https://sites.google.com/view/collab-ai-and-human-modeling/home">CAIHu,AAAI,2024</a>
+- date: November 2023
+  text: Presented <a href="https://www.researchgate.net/publication/376450321_Analyzing_User_Learning_in_Interactive_Data_Exploration">'Analyzing
+    User Learning in Interactive Data Exploration'</a> at <a href="https://www.microsoft.com/en-us/research/event/northwest-database-society-nwds-annual-meeting-2023/">NWDS</a>
+    @ Microsoft Research
+- date: October 2023
+  text: 1st place <a href="https://guides.library.oregonstate.edu/c.php?g=897062&p=9728058">Graduate
+    Students' Visualize Your Bibliography Competition</a>

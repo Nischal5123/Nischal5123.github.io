@@ -1,0 +1,13 @@
+---
+rimm:
+  name: RIMM
+  title: Reliable interaction with misaligned, manipulative, and deceptive agents
+  url: https://research.engr.oregonstate.edu/idea/rimm-reliable-interaction-misaligned-manipulative-and-deceptive-agents
+hudl:
+  name: Human Data Interaction
+  title: Human Data Interaction
+  url: https://research.engr.oregonstate.edu/idea/hudl-human-data-collaboration
+dirty:
+  name: ML on Raw Data
+  title: Machine learning on raw data
+  url: https://research.engr.oregonstate.edu/idea/ml-dirty-data
