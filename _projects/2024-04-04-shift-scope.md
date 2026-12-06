@@ -12,6 +12,9 @@ anchor: shiftscope
 program: hudl
 display_year: 2024
 authors: Sanad Saha, Nischal Aryal, Leilani Battle, and Arash Termehchy
+equal_contributors:
+  - Sanad Saha
+  - Nischal Aryal
 publicationurl: https://doi.org/10.1145/3626246.3654753
 codeurl: https://github.com/sanadcsedu/ShiftScope/tree/shiftscope-lite
 demourl: https://www.youtube.com/watch?v=n-jST9ShrfU

@@ -11,6 +11,9 @@ anchor: user-learning
 program: hudl
 display_year: 2024
 authors: Sanad Saha, Nischal Aryal, Leilani Battle, and Arash Termehchy
+equal_contributors:
+  - Sanad Saha
+  - Nischal Aryal
 publicationurl: https://doi.org/10.1109/ICDE60146.2024.00460
 bibtex: |-
   @inproceedings{saha2024userlearning,

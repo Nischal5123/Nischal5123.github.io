@@ -11,6 +11,9 @@ anchor: data-focus
 program: hudl
 display_year: 2025
 authors: Sanad Saha, Nischal Aryal, Leilani Battle, and Arash Termehchy
+equal_contributors:
+  - Sanad Saha
+  - Nischal Aryal
 publicationurl: https://doi.org/10.1145/3708359.3712154
 codeurl: https://anonymous.4open.science/r/Modeling_Users_Data_Focus_in_EVA_using_RL_and_ML-654E/README.md
 bibtex: |-

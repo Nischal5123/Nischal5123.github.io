@@ -12,6 +12,9 @@ anchor: user-behavior
 program: hudl
 display_year: 2024
 authors: Sanad Saha, Nischal Aryal, Leilani Battle, and Arash Termehchy
+equal_contributors:
+  - Sanad Saha
+  - Nischal Aryal
 bibtex: |-
   @inproceedings{saha2024userbehavior,
     title = {How Does User Behavior Evolve During Exploratory Visual Analysis?},

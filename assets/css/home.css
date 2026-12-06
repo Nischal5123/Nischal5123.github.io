@@ -59,6 +59,8 @@ nav a[aria-current] { border-bottom-color: var(--accent); }
 .section > h2 { margin-bottom: 1.1rem; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.1rem; }
 .section-intro { color: var(--muted); margin-bottom: 1.5rem; }
+.contribution-note { color: var(--muted); font-size: .87rem; margin-bottom: .5rem; }
+.equal-contribution-mark { color: var(--accent); font-weight: 600; }
 .legacy-anchor { display: block; scroll-margin-top: var(--header-offset); }
 .publication-group + .publication-group { margin-top: 1.8rem; }
 .publication-year { font-size: 1.1rem; color: var(--ink); font-weight: 700; margin-bottom: 1rem; }
