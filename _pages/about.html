@@ -14,10 +14,11 @@ redirect_from:
     <p class="intro-role">PhD Candidate in Computer Science</p>
     <p>I develop methods for <strong>trustworthy and reliable interaction with AI systems and agents</strong>, particularly when their objectives differ from those of users. My research combines data management, machine learning and game theory to help users obtain reliable information and make informed decisions.</p>
     <p>I am part of the <a href="https://research.engr.oregonstate.edu/idea/">IDEA Lab</a> at <a href="https://oregonstate.edu/">Oregon State University</a>, advised by <a href="https://engineering.oregonstate.edu/people/arash-termehchy">Professor Arash Termehchy</a>.</p>
-    <div class="profile-links" aria-label="Profile links">
+    <div class="profile-links" aria-label="Contact and profile links">
       <a href="{{ site.author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar">{% include profile-icon.html name='scholar' %}</a>
       <a href="https://github.com/{{ site.author.github }}" aria-label="GitHub" title="GitHub">{% include profile-icon.html name='github' %}</a>
       <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" aria-label="LinkedIn" title="LinkedIn">{% include profile-icon.html name='linkedin' %}</a>
+      <a class="email-link" href="mailto:{{ site.author.email }}" aria-label="Email Nischal Aryal at {{ site.author.email }}">{% include profile-icon.html name='email' %}<span class="email-address">{{ site.author.email | replace: '@', ' [at] ' | replace: '.', ' [dot] ' }}</span></a>
     </div>
   </div>
   <img class="portrait" src="{{ '/images/avatar-portrait.jpg' | relative_url }}" alt="Nischal Aryal" width="720" height="960" fetchpriority="high">
@@ -41,7 +42,6 @@ redirect_from:
     <a class="text-link" href="{{ site.author.googlescholar }}">Google Scholar</a>
   </div>
   <p class="section-intro">Research on reliable interactions with AI, human-data interaction, and machine learning on raw data.</p>
-  <p class="contribution-note" id="equal-contribution-note"><em><sup>*</sup> Equal contribution.</em></p>
   <div class="project-list">
     {% assign projects = site.projects | where_exp: 'project', 'project.selected != false' | sort: 'date' | reverse %}
     {% assign years = projects | group_by: 'display_year' | sort: 'name' | reverse %}
@@ -54,6 +54,7 @@ redirect_from:
     </div>
     {% endfor %}
   </div>
+  <p class="contribution-note" id="equal-contribution-note"><em><sup>*</sup> Equal contribution.</em></p>
   {% comment %}
   Optional collaborator line, kept hidden for now. Confirm the remaining profile links before enabling.
   <p class="collaborators">

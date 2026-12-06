@@ -15,7 +15,7 @@
 <img class="conference-icon conference-icon--arxiv" src="{{ '/images/conferences/arxiv.svg' | relative_url }}" alt="" width="48" height="18" decoding="async">
 {% elsif conference_text contains 'Preprint' %}
 <svg class="conference-icon conference-icon--document" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg>
-{% elsif conference_text contains 'Inari' %}
+{% elsif conference_text contains 'INARI' or conference_text contains 'Inari' %}
 <img class="conference-icon conference-icon--organization" src="{{ '/images/organizations/inari.jpg' | relative_url }}" alt="" width="20" height="20" decoding="async">
 {% elsif conference_text contains 'NWDS' %}
 <svg class="conference-icon conference-icon--talk" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><path d="M3 3h18v12H3ZM12 15v6M8 21h8M6 10l4-3 4 3 4-4"/></svg>
