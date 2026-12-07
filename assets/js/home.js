@@ -54,14 +54,72 @@
   const newsScroll = document.querySelector('.news-scroll');
   if (newsScroll) {
     const newsList = newsScroll.querySelector('.news-list');
+    // Keep swipes over the news available for page scrolling; only this control scrolls the list.
+    const newsBrowser = newsScroll.closest('.news-browser');
+    const newsSlider = newsBrowser.querySelector('.news-slider');
+    let dragOffset = null;
+    let thumbHeight = 44;
+    const maxNewsScroll = () => Math.max(0, newsScroll.scrollHeight - newsScroll.clientHeight);
+
+    function syncNewsSlider() {
+      const maximum = maxNewsScroll();
+      const progress = maximum ? newsScroll.scrollTop / maximum : 0;
+      thumbHeight = Math.min(newsSlider.clientHeight, Math.max(44, newsSlider.clientHeight * newsScroll.clientHeight / newsScroll.scrollHeight));
+      newsSlider.style.setProperty('--thumb-height', thumbHeight + 'px');
+      newsSlider.style.setProperty('--thumb-top', progress * (newsSlider.clientHeight - thumbHeight) + 'px');
+      newsSlider.setAttribute('aria-valuenow', String(Math.round(progress * 100)));
+      newsSlider.setAttribute('aria-valuetext', Math.round(progress * 100) + '% through recent news');
+    }
+
     function sizeNews() {
       const visibleCount = Number(newsScroll.dataset.visibleCount) || 5;
       const lastVisibleUpdate = newsList.children[Math.min(visibleCount - 1, newsList.children.length - 1)];
       if (lastVisibleUpdate) {
+        const hasOlderNews = newsList.children.length > visibleCount;
+        newsBrowser.classList.toggle('is-active', hasOlderNews);
+        newsSlider.hidden = !hasOlderNews;
         const height = lastVisibleUpdate.getBoundingClientRect().bottom - newsList.getBoundingClientRect().top;
-        newsScroll.style.maxHeight = Math.ceil(height) + 'px';
+        newsScroll.style.maxHeight = hasOlderNews ? Math.ceil(height) + 'px' : '';
+        syncNewsSlider();
       }
     }
+
+    function dragNews(event) {
+      const track = newsSlider.getBoundingClientRect();
+      const travel = track.height - thumbHeight;
+      const progress = travel > 0 ? (event.clientY - track.top - dragOffset) / travel : 0;
+      newsScroll.scrollTop = Math.max(0, Math.min(1, progress)) * maxNewsScroll();
+      syncNewsSlider();
+    }
+
+    newsSlider.addEventListener('pointerdown', event => {
+      if (!event.isPrimary || event.button !== 0) return;
+      const thumb = newsSlider.querySelector('.news-slider-thumb').getBoundingClientRect();
+      dragOffset = event.clientY >= thumb.top && event.clientY <= thumb.bottom ? event.clientY - thumb.top : thumbHeight / 2;
+      newsSlider.focus({ preventScroll: true });
+      newsSlider.setPointerCapture(event.pointerId);
+      dragNews(event);
+    });
+    newsSlider.addEventListener('pointermove', event => {
+      if (dragOffset !== null) dragNews(event);
+    });
+    newsSlider.addEventListener('lostpointercapture', () => { dragOffset = null; });
+    newsSlider.addEventListener('keydown', event => {
+      const steps = { ArrowDown: 48, ArrowUp: -48, PageDown: newsScroll.clientHeight, PageUp: -newsScroll.clientHeight };
+      if (event.key === 'Home') newsScroll.scrollTop = 0;
+      else if (event.key === 'End') newsScroll.scrollTop = maxNewsScroll();
+      else if (event.key in steps) newsScroll.scrollTop += steps[event.key];
+      else return;
+      event.preventDefault();
+      syncNewsSlider();
+    });
+    newsSlider.addEventListener('wheel', event => {
+      event.preventDefault();
+      const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? newsScroll.clientHeight : 1;
+      newsScroll.scrollTop += event.deltaY * unit;
+      syncNewsSlider();
+    }, { passive: false });
+    newsScroll.addEventListener('scroll', syncNewsSlider, { passive: true });
     sizeNews();
     window.addEventListener('resize', sizeNews);
     window.addEventListener('load', sizeNews);

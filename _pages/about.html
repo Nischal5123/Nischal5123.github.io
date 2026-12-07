@@ -39,12 +39,15 @@ redirect_from:
 
 <section id="news" class="section" aria-labelledby="news-title" data-section>
   <h2 id="news-title">Recent News</h2>
-  <div class="news-scroll" tabindex="0" role="region" aria-label="Recent news; scroll for more" data-visible-count="5">
-    <ul class="news-list">
-      {% for item in site.data.news %}
-      <li><span class="news-date">{{ item.date }}</span><div>{% include conference-icon.html text=item.text %}{{ item.text }}</div></li>
-      {% endfor %}
-    </ul>
+  <div class="news-browser">
+    <div id="news-items" class="news-scroll" role="region" aria-label="Recent news" data-visible-count="5">
+      <ul class="news-list">
+        {% for item in site.data.news %}
+        <li><span class="news-date">{{ item.date }}</span><div>{% include conference-icon.html text=item.text %}{{ item.text }}</div></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="news-slider" role="scrollbar" tabindex="0" aria-label="Scroll recent news" aria-controls="news-items" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span class="news-slider-thumb" aria-hidden="true"></span></div>
   </div>
 </section>
 

@@ -30,7 +30,7 @@ html { scroll-behavior: smooth; scroll-padding-top: var(--header-offset); }
 body { margin: 0; background: var(--background); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 1rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
 a { color: var(--accent); text-decoration: none; text-underline-offset: .2em; }
 a:hover { text-decoration: underline; }
-a:focus-visible, button:focus-visible, .news-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 2px; }
+a:focus-visible, button:focus-visible, .news-slider:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 2px; }
 button { -webkit-tap-highlight-color: transparent; }
 button { font: inherit; }
 [hidden] { display: none !important; }
@@ -76,7 +76,11 @@ nav a[aria-current] { border-bottom-color: var(--accent); }
 .legacy-anchor { display: block; scroll-margin-top: var(--header-offset); }
 .publication-group + .publication-group { margin-top: 1.8rem; }
 .publication-year { font-size: 1.1rem; color: var(--ink); font-weight: 700; margin-bottom: 1rem; }
-.news-scroll { max-height: 28rem; overflow-y: auto; scrollbar-gutter: stable; scrollbar-width: thin; scrollbar-color: var(--accent) var(--wash); padding-right: .65rem; }
+.news-browser.is-active { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: .2rem; }
+.news-browser.is-active .news-scroll { overflow: hidden; touch-action: pan-y; }
+.news-slider { position: relative; min-height: 44px; cursor: pointer; touch-action: none; user-select: none; }
+.news-slider::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 2px); width: 4px; background: var(--wash); border-radius: 4px; }
+.news-slider-thumb { position: absolute; left: calc(50% - 3px); top: var(--thumb-top, 0px); width: 6px; height: var(--thumb-height, 44px); background: var(--accent); border-radius: 4px; }
 .news-list { list-style: none; padding: 0; margin: 0; }
 .news-list li { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 1.5rem; padding: .65rem 0; font-size: .95rem; }
 .news-date { font-size: .87rem; color: var(--muted); padding-top: .1rem; }
@@ -144,7 +148,6 @@ nav a[aria-current] { border-bottom-color: var(--accent); }
   .profile-links .email-link { flex-basis: 100%; }
   .section { padding: 1.5rem 0 1.7rem; }
   h2 { font-size: 1.4rem; }
-  .news-scroll { max-height: 48rem; }
   .news-list li { grid-template-columns: minmax(0, 1fr); gap: .2rem; padding-block: .75rem; }
   .news-date { padding: 0; font-size: .83rem; }
   .project { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; padding-block: 1.7rem; scroll-margin-top: 8rem; }
