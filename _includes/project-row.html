@@ -17,7 +17,7 @@
       <p class="project-authors">{{ authors | replace: 'Nischal Aryal', '<strong>Nischal Aryal</strong>' }}</p>
     {% endif %}
     <p class="project-venue">{% include conference-icon.html text=project.venue %}{% if project.venue_url %}<a href="{{ project.venue_url }}">{{ project.venue }}</a>{% else %}{{ project.venue }}{% endif %}</p>
-    {% if project.note %}<p class="project-note">{% include conference-icon.html text=project.note_workshop_name %}{{ project.note }}{% if project.note_workshop_url %} <a href="{{ project.note_workshop_url }}">{{ project.note_workshop_name }}</a>.{% endif %}</p>{% endif %}
+    {% if project.note %}<p class="project-note">{% include conference-icon.html text=project.note_workshop_name %}{{ project.note }}{% if project.note_paper_url %} <a href="{{ project.note_paper_url }}">{{ project.note_paper_title }}</a> ·{% endif %}{% if project.note_workshop_url %} <a href="{{ project.note_workshop_url }}">{{ project.note_workshop_name }}</a>.{% endif %}</p>{% endif %}
     <div class="project-actions" aria-label="Resources for {{ project.title | escape }}">
       <a href="{{ project.paperurl | relative_url }}">Paper</a>
       {% if project.codeurl %}<a href="{{ project.codeurl }}">Code</a>{% endif %}

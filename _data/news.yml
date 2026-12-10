@@ -1,13 +1,13 @@
 ---
 - date: December 2026
-  text: Our paper 'Reliable Learning from Misaligned Agents' has been accepted to the <a href="https://embodied-meta-alignment.pages.dev/">Embodied AI Meta-alignment Workshop at AAAI-27</a>.
+  text: Our paper <a href="https://openreview.net/forum?id=zx7NeM2rob">'Reliable Learning Using Misaligned Agents'</a> has been accepted to the <a href="https://embodied-meta-alignment.pages.dev/">Embodied AI Meta-alignment Workshop at AAAI-27</a>.
 - date: December 2026
   text: Our paper <a href="https://research.engr.oregonstate.edu/idea/sites/research.engr.oregonstate.edu.idea/files/aaai27_coi_ml.pdf">'Learning
     with Conflicts of Interest'</a> has been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI-27</a>.
 - date: October 2026
-  text: Our papers <a href="https://arxiv.org/pdf/2603.05704">'Querying with Conflicts
-    of Interest'</a> and <a href="https://arxiv.org/pdf/2605.15504">'Learning with
-    Conflicts of Interest'</a> have been accepted to the <a href="https://bialign-workshop.github.io/neurips2026">BiAlign
+  text: Our papers <a href="https://openreview.net/forum?id=w7MvdPED25">'Reliable and Informative Interaction
+    with Misaligned Agents'</a> and <a href="https://openreview.net/forum?id=zx7NeM2rob">'Reliable Learning
+    Using Misaligned Agents'</a> have been accepted to the <a href="https://bialign.org/neurips2026">BiAlign
     workshop at NeurIPS 2026</a>.
 - date: July 2026
   text: A short version of <a href="https://vldb.org/2026/Workshops/VLDB-Workshops-2026/DASHSys/DASHSys26_28.pdf">'Querying

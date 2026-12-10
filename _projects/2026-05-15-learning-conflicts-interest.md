@@ -12,9 +12,11 @@ anchor: learning-conflicts
 program: rimm
 display_year: 2027
 authors: Nischal Aryal, Arash Termehchy, Ali Vakilian, and Marianne Winslett
-note: Also presented at the
+note: 'Workshop version:'
+note_paper_title: Reliable Learning Using Misaligned Agents
+note_paper_url: https://openreview.net/forum?id=zx7NeM2rob
 note_workshop_name: BiAlign workshop at NeurIPS 2026
-note_workshop_url: https://bialign-workshop.github.io/neurips2026
+note_workshop_url: https://bialign.org/neurips2026
 citation_note: AAAI proceedings forthcoming. This citation refers to the available preprint.
 bibtex: |-
   @misc{aryal2026learningconflicts,

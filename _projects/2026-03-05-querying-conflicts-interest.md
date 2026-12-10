@@ -15,9 +15,11 @@ program: rimm
 display_year: 2026
 authors: Nischal Aryal, Arash Termehchy, and Marianne Winslett
 extendedurl: https://arxiv.org/abs/2603.05704
-note: 'Related presentation: Reliable and Informative Interaction with Misaligned Agents,'
+note: 'Related workshop paper:'
+note_paper_title: Reliable and Informative Interaction with Misaligned Agents
+note_paper_url: https://openreview.net/forum?id=w7MvdPED25
 note_workshop_name: BiAlign workshop at NeurIPS 2026
-note_workshop_url: https://bialign-workshop.github.io/neurips2026
+note_workshop_url: https://bialign.org/neurips2026
 bibtex: |-
   @inproceedings{aryal2026queryingdashsys,
     title = {Querying with Conflicts of Interest},
